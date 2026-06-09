@@ -1,0 +1,36 @@
+{
+  "pedidos": [
+    {
+      "_id": "550e8400-e29b-41d4-a716-446655440001",
+      "numeroPedido": 1001,
+      "cliente": "Cliente A",
+      "itens": [
+        {
+          "codigoProduto": 1,
+          "descricao": "Mouse",
+          "quantidade": 2,
+          "precoUnitario": 50
+        },
+        {
+          "codigoProduto": 2,
+          "descricao": "Teclado",
+          "quantidade": 1,
+          "precoUnitario": 120
+        }
+      ]
+    },
+    {
+      "_id": "550e8400-e29b-41d4-a716-446655440002",
+      "numeroPedido": 1002,
+      "cliente": "Cliente B",
+      "itens": [
+        {
+          "codigoProduto": 3,
+          "descricao": "Monitor",
+          "quantidade": 1,
+          "precoUnitario": 900
+        }
+      ]
+    }
+  ]
+}

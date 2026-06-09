@@ -1,0 +1,28 @@
+{
+  "name": "dev_node_test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/main.js",
+  "scripts": {
+    "dev:json": "tsx watch src/parte1-main-json.ts",
+    "dev:api": "tsx watch src/parte2-api-sync.ts",
+    "dev:clean": "tsx watch src/parte3-clean-api.ts",
+    "build": "tsc",
+    "start": "node dist/parte3-clean-api.js",
+    "test": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.9.2",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.8"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
